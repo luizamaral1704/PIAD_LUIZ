@@ -1,8 +1,14 @@
-# <img src="https://api.iconify.design/mdi/robot-outline.svg?color=black" width="32" height="32" align="absmiddle"> Projeto 2: Dados Avançados e Análise Preditiva
+# <img src="https://api.iconify.design/mdi/robot-outline.svg?color=black" width="32" height="32" align="absmiddle"> Projeto 2: Análise Preditiva e Dados Avançados (Opcional)
 
-Este projeto eleva o nível técnico. Introduziremos técnicas mais sofisticadas do ecossistema Python.
+## <img src="https://api.iconify.design/mdi/briefcase-outline.svg?color=black" width="28" height="28" align="absmiddle"> Sobre a Fase 2: Projetos e Portfólio
+Nesta fase, você encontrará os projetos práticos que integram os conhecimentos da Fase 1, desenhados para compor o portfólio no GitHub.
 
-## <img src="https://api.iconify.design/mdi/check-all.svg?color=black" width="24" height="24" align="absmiddle"> Etapas do Projeto
-1. **Engenharia de Recursos (Feature Engineering):** Criar novas colunas métricas a partir dos dados existentes.
-2. **Modelagem:** Criar um modelo de Machine Learning simples (ex: Regressão Linear com Scikit-Learn) ou uma análise complexa.
-3. **Validação:** Mensurar a assertividade da análise.
+---
+
+- **Objetivo:** Explorar um pouco de Machine Learning simples (se houver interesse).
+- **Tarefas para o projeto:**
+  1. Preparar dados com Pandas no nalise_complexa.ipynb.
+  2. Treinar modelo simples com Scikit-learn (regressão ou classificação).
+  3. Visualizar resultados no Power BI.
+- **Recursos:**
+  - **Kaggle Learn - Machine Learning:** ([Acessar](https://www.kaggle.com/learn/machine-learning)).

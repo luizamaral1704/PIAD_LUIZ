@@ -1,7 +1,11 @@
 # <img src="https://api.iconify.design/mdi/finance.svg?color=black" width="32" height="32" align="absmiddle"> Projeto 3: Solução de Negócio e Storytelling
 
-O grand finale. O foco aqui não é mostrar que você sabe fazer código, mas sim que você consegue gerar **impacto em negócios**.
+## <img src="https://api.iconify.design/mdi/briefcase-outline.svg?color=black" width="28" height="28" align="absmiddle"> Sobre a Fase 2: Projetos e Portfólio
+Nesta fase, você encontrará os projetos práticos que integram os conhecimentos da Fase 1, desenhados para compor o portfólio no GitHub.
 
-## <img src="https://api.iconify.design/mdi/check-all.svg?color=black" width="24" height="24" align="absmiddle"> Etapas do Projeto
-1. **Desenvolvimento do Dashboard:** Um painel executivo no Power BI, limpo e direto.
-2. **Apresentação:** Criação de slides (ou vídeo) guiando a audiência através do problema, análise e recomendação estratégica.
+---
+
+- **Objetivo:** Integrar os conhecimentos focando em storytelling final.
+- **Tarefas para o projeto:**
+  1. Criar um dashboard completo no Power BI (solucao_negocio.pbix).
+  2. Preparar uma breve apresentação (slides em PDF na pasta /apresentacao/ ou vídeo) para os insights encontrados.
