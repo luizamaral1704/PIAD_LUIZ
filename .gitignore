@@ -1,0 +1,6 @@
+﻿# Ignorar bases de dados pesadas para não estourar o limite do GitHub
+*.csv
+
+# Descomente as linhas abaixo se seus arquivos de Excel ou Power BI ficarem maiores que 50MB
+# *.xlsx
+# *.pbix
